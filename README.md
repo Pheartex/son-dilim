@@ -13,7 +13,7 @@
 - **Rules separate from the engine.** The game logic is a C# layer that doesn't depend on Unity, covered by over 150 automated tests
 - **Difficulty measured with bots** of different skill levels playing hundreds of games
 
-**Built with:** Unity 6, C#, Blender
+**Built with:** Unity 6, C#, Blender\
 **Status:** in development since December 2026
 
 The source code is private. This page is here to show the project.
